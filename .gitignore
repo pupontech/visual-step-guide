@@ -1,0 +1,7 @@
+# Generated guides (may contain private or environment-specific details)
+visual-guides/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
